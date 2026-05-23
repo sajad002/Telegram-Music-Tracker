@@ -1,0 +1,25 @@
+# Android / Gradle generated files
+.gradle/
+build/
+app/build/
+
+# APK outputs
+*.apk
+*.aab
+
+# Signing keys and private config
+*.jks
+*.keystore
+keystore.properties
+local.properties
+
+# Database exports
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor temp files
+*.swp
+*.swo
+*~
+.DS_Store
